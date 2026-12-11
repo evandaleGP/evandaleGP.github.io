@@ -2908,6 +2908,35 @@ table.alt tbody tr td {
 .profiles .profile .content > :last-child {
   margin-bottom: 0;
 }
+.profiles .profile-one {
+  background: #ffffff;
+  border-radius: 4px;
+  -webkit-box-shadow: 0px 15px 59px -20px rgba(0, 0, 0, 0.35);
+          box-shadow: 0px 15px 59px -20px rgba(0, 0, 0, 0.35);
+  margin-bottom: 2rem;
+  padding: 3rem 2rem;
+  position: relative;
+  width: 99%;
+}
+.profiles .profile-one:before {
+  background: #401353;
+  border-radius: 4px 4px 0 0;
+  content: "";
+  height: 9rem;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+.profiles .profile-one .image {
+  margin: 1rem 0 2rem 0;
+}
+.profiles .profile-one .image img {
+  border-radius: 100%;
+}
+.profiles .profile-one .content > :last-child {
+  margin-bottom: 0;
+}
 .profiles .profile-two {
   background: #ffffff;
   border-radius: 4px;
